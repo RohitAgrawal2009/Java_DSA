@@ -3,16 +3,15 @@ class Solution {
         if (x < 0) {
             return false;
         }
-
-        int original = x;
-        long reverse = 0;
-
-        while (x > 0) {
-            int digit = x % 10;
-            reverse = reverse * 10 + digit;
-            x = x / 10;
+        int y = x;
+        int rev = 0;
+        while (x != 0) {
+            rev = rev * 10 + x % 10;
+            x /= 10;
         }
-
-        return original == reverse;
+        if (rev == y) {
+            return true;
+        }
+        return false;
     }
 }
