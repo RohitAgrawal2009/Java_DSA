@@ -6,9 +6,10 @@ class Solution {
                 sum += i;
             }
         }
-        if (sum == num)
+        if (sum == num) {
             return true;
-        else
+        } else {
             return false;
+        }
     }
 }
