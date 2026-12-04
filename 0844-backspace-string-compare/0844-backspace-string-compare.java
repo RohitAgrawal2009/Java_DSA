@@ -18,13 +18,16 @@ class Solution {
                 st2.push(ch);
             }
         }
-        if(st1.size() != st2.size()) return false;
+        // check stringss
+        if (st1.size() != st2.size())
+            return false;
 
-        while(!st1.isEmpty()){
-            if(st1.pop() != st2.pop()) return false;
+        while (!st1.isEmpty()) {
+            if (st1.pop() != st2.pop())
+                return false;
         }
 
-      //orrr // return st1.equals(st2);
-      return true;
+        //orrr // return st1.equals(st2);
+        return true;
     }
 }
