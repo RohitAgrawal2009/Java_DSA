@@ -4,7 +4,6 @@ class Solution {
         if (num < 10) {
             return num;
         }
-        // sum the digit of current num
         int sum = 0;
         int temp = num;
         while (temp > 0) {
