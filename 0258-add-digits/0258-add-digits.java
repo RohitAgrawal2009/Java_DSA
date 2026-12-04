@@ -1,6 +1,5 @@
 class Solution {
     public int addDigits(int num) {
-        // Base Case 
         if (num < 10) {
             return num;
         }
