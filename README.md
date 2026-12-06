@@ -7,6 +7,7 @@
 | [0002-add-two-numbers](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0202-happy-number) |
@@ -99,6 +100,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0141-linked-list-cycle) |
@@ -124,6 +126,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0049-group-anagrams) |
