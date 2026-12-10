@@ -99,6 +99,7 @@
 | [3683-earliest-time-to-finish-one-task](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3683-earliest-time-to-finish-one-task) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3979-maximum-valid-pair-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3979-maximum-valid-pair-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -350,6 +351,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3979-maximum-valid-pair-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3979-maximum-valid-pair-sum) |
 ## Stack
 |  |
 | ------- |
