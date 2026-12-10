@@ -41,6 +41,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0041-first-missing-positive) |
@@ -191,6 +192,7 @@
 | [0011-container-with-most-water](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0125-valid-palindrome) |
