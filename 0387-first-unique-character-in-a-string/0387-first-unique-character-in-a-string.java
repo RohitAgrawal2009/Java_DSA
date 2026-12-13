@@ -1,21 +1,14 @@
 class Solution {
     public int firstUniqChar(String s) {
-
-        int n = s.length();
-        for (int i = 0; i < n; i++) {
-            int count = 0;
-            for (int j = 0; j < n; j++) {
-                if (i != j && s.charAt(i) == s.charAt(j)) {
-                    count++;
-                    break;
-                }
-            }
-            if (count == 0){
+        int freq[] = new int[256];
+        for (int i = 0; i < s.length(); i++) {
+            freq[s.charAt(i)]++;
+        }
+        for (int i = 0; i < s.length(); i++) {
+            if (freq[s.charAt(i)] == 1) {
                 return i;
             }
         }
         return -1;
-
-       
     }
 }
