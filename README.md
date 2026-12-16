@@ -14,6 +14,7 @@
 | [0202-happy-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0342-power-of-four) |
@@ -60,6 +61,7 @@
 | [0219-contains-duplicate-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -115,6 +117,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -231,6 +234,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -274,6 +278,7 @@
 | [0049-group-anagrams](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0179-largest-number) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0561-array-partition](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0561-array-partition) |
@@ -327,6 +332,7 @@
 | ------- |
 | [0136-single-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0342-power-of-four) |
 ## Design
 |  |
