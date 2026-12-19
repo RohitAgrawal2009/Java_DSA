@@ -6,7 +6,7 @@ class Solution {
             if (sb.length() == s.length()) {
                 return sb.toString().equals(s);
             }
-            if (sb.length() >= s.length()) {
+            if (sb.length() > s.length()) {
                 return false;
             }
         }
