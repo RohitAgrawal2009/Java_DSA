@@ -17,6 +17,7 @@
 | [0258-add-digits](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0342-power-of-four) |
 | [0441-arranging-coins](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0441-arranging-coins) |
@@ -353,6 +354,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
