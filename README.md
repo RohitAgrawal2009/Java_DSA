@@ -24,6 +24,7 @@
 | [0507-perfect-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0836-rectangle-overlap) |
 | [0892-surface-area-of-3d-shapes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0892-surface-area-of-3d-shapes) |
 | [1137-n-th-tribonacci-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -354,6 +355,7 @@
 | [0191-number-of-1-bits](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Design
 |  |
 | ------- |
@@ -495,10 +497,12 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Union-Find
 |  |
 | ------- |
