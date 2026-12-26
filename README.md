@@ -92,6 +92,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2090-k-radius-subarray-averages](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2090-k-radius-subarray-averages) |
 | [2104-sum-of-subarray-ranges](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2256-minimum-average-difference](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2747-count-zero-request-servers](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2747-count-zero-request-servers) |
@@ -265,6 +266,7 @@
 | [0724-find-pivot-index](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Dynamic Programming
 |  |
