@@ -25,6 +25,7 @@
 | [0509-fibonacci-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0670-maximum-swap) |
 | [0836-rectangle-overlap](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0836-rectangle-overlap) |
+| [0892-surface-area-of-3d-shapes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0892-surface-area-of-3d-shapes) |
 | [1137-n-th-tribonacci-number](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1837-sum-of-digits-in-base-k](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/1837-sum-of-digits-in-base-k) |
@@ -78,6 +79,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0875-koko-eating-bananas) |
+| [0892-surface-area-of-3d-shapes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0892-surface-area-of-3d-shapes) |
 | [0904-fruit-into-baskets](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0912-sort-an-array) |
@@ -285,6 +287,7 @@
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0836-rectangle-overlap) |
+| [0892-surface-area-of-3d-shapes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0892-surface-area-of-3d-shapes) |
 ## Sorting
 |  |
 | ------- |
@@ -504,6 +507,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0200-number-of-islands) |
+| [0892-surface-area-of-3d-shapes](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0892-surface-area-of-3d-shapes) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
