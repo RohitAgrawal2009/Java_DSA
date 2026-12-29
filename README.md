@@ -151,6 +151,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0012-integer-to-roman) |
@@ -217,6 +218,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0027-remove-element) |
@@ -276,6 +278,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0053-maximum-subarray) |
@@ -562,4 +565,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0239-sliding-window-maximum) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/RohitAgrawal2009/Java_DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
